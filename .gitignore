@@ -1,0 +1,65 @@
+# Node dependencies
+node_modules/
+**/node_modules/
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# pnpm store
+.pnpm-store/
+
+# Build / output
+dist/
+build/
+out/
+coverage/
+.vite/
+.vite/*
+.next/
+.nuxt/
+.expo/
+parcel-cache/
+.cache/
+
+# TypeScript
+*.tsbuildinfo
+
+# Environment files
+.env
+.env.*
+.env.local
+.secret
+
+# Databases
+*.sqlite
+*.sqlite3
+*.db
+*.db-journal
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor directories
+.vscode/
+.idea/
+*.sublime-workspace
+
+# Misc
+*.tgz
+*.gz
+*.zip
+
+# Temporary files
+tmp/
+temp/
+
+# Ignore VS Code test data
+.vscode-test/
+
+# Ignore Mac Finder metadata
+Icon\r
